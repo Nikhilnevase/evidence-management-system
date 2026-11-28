@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --navy: #0f172a;
+  --navy-light: #1e293b;
+  --accent: #2563eb;
+
+  --bg: #f1f5f9;         
+  --card: #ffffff;       
+  --sidebar: #0f172a;   
+
+  --text: #0f172a;      
+  --muted: #475569;       
+  --border: #cbd5e1;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+
+#root {
+  min-height: 100vh;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text);
+  font-weight: 700;
+}
+
+
+p {
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: var(--text);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+th {
+  background: #e2e8f0;
+  color: var(--text);
+  padding: 14px;
+  text-align: left;
+  font-weight: 700;
+}
+
+td {
+  padding: 14px;
+  color: #1e293b;
+  border-bottom: 1px solid var(--border);
+}
+
+
+input,
+select,
+textarea {
+  color: var(--text);
+  background: white;
+  border: 1px solid var(--border);
+}
+
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+
+@layer components {
+
+
+  .card {
+    @apply bg-white border border-slate-300 rounded-2xl shadow-md p-5;
+  }
+
+ 
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl transition;
+  }
+
+ 
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white px-3 py-2 rounded-lg;
+  }
+
+
+  .btn-success {
+    @apply bg-green-600 hover:bg-green-700 text-white px-3 py-2 rounded-lg;
+  }
+
+
+  .input {
+    @apply w-full p-3 rounded-xl bg-white border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+ 
+  .sidebar {
+    background: var(--sidebar);
+    color: white;
+  }
+}
+
+
+.sidebar,
+.sidebar * {
+  color: white !important;
+}
+
+
+.sidebar a {
+  color: white !important;
+  text-decoration: none;
+}
+
+
+.sidebar button {
+  color: white !important;
+}
+
+
+.sidebar a:hover,
+.sidebar button:hover {
+  color: #cbd5e1 !important;
+}
