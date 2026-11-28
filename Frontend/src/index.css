@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 Global Theme (Navy Blue + Grey White Professional) */
+:root {
+  --navy: #0f172a;
+  --navy-light: #1e293b;
+  --accent: #2563eb;
+
+  --bg: #f1f5f9;          /* light grey */
+  --card: #ffffff;        /* white cards */
+  --sidebar: #0f172a;     /* navy sidebar */
+
+  --text: #0f172a;        /* dark text */
+  --muted: #475569;       /* paragraph */
+  --border: #cbd5e1;
+}
+
+/* 🔥 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔥 Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* 🔥 Root */
+#root {
+  min-height: 100vh;
+}
+
+/* 🔥 Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* 🔥 Paragraph */
+p {
+  color: var(--muted);
+}
+
+/* 🔥 Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: var(--text);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+th {
+  background: #e2e8f0;
+  color: var(--text);
+  padding: 14px;
+  text-align: left;
+  font-weight: 700;
+}
+
+td {
+  padding: 14px;
+  color: #1e293b;
+  border-bottom: 1px solid var(--border);
+}
+
+/* 🔥 Inputs */
+input,
+select,
+textarea {
+  color: var(--text);
+  background: white;
+  border: 1px solid var(--border);
+}
+
+/* 🔥 Buttons */
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* 🔥 Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* 🔥 Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+/* 🔥 Premium Components */
+@layer components {
+
+  /* Card */
+  .card {
+    @apply bg-white border border-slate-300 rounded-2xl shadow-md p-5;
+  }
+
+  /* Primary Button */
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl transition;
+  }
+
+  /* Danger Button */
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white px-3 py-2 rounded-lg;
+  }
+
+  /* Success Button */
+  .btn-success {
+    @apply bg-green-600 hover:bg-green-700 text-white px-3 py-2 rounded-lg;
+  }
+
+  /* Input */
+  .input {
+    @apply w-full p-3 rounded-xl bg-white border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    background: var(--sidebar);
+    color: white;
+  }
+}
+
+/* 🔥 Sidebar text fix */
+.sidebar,
+.sidebar * {
+  color: white !important;
+}
+
+/* Sidebar links */
+.sidebar a {
+  color: white !important;
+  text-decoration: none;
+}
+
+/* Sidebar icons/buttons */
+.sidebar button {
+  color: white !important;
+}
+
+/* Hover effect */
+.sidebar a:hover,
+.sidebar button:hover {
+  color: #cbd5e1 !important;
+}
